@@ -1,0 +1,43 @@
+.news-card {
+    display: flex;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* IMAGE LEFT */
+.news-card img {
+    width: 40%;            /* desktop only */
+    object-fit: cover;
+    aspect-ratio: 1 / 1;   /* keeps square shape */
+    display: block;
+}
+
+/* CONTENT RIGHT */
+.news-content {
+    flex: 1;
+    padding: 1rem;
+}
+
+.news-content h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.news-content p {
+    font-size: 0.875rem;
+}
+
+/* ====== MOBILE FIX ====== */
+@media(max-width: 700px) {
+    .news-card {
+        flex-direction: column;
+    }
+
+    .news-card img {
+        width: 100%;        /* full width on mobile */
+        height: 180px;       /* fixed height */
+        aspect-ratio: auto;  /* allow natural height */
+    }
+}
