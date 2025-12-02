@@ -10,9 +10,9 @@
     /*This will let you SEE which element is sticking outside the viewport. */
 }
 
-    body {
-  overflow-x: hidden;
-  /* This hides accidental horizontal scroll (but doesn’t fix root cause). */
+body {
+    overflow-x: hidden;
+    /* This hides accidental horizontal scroll (but doesn’t fix root cause). */
 }
 
 
@@ -27,98 +27,98 @@
 
 @media (max-width: 480px) {
 
-.topbar-content .contact-info{
-    display: inline-block;
-    /* display: flex;
+    .topbar-content .contact-info {
+        display: inline-block;
+        /* display: flex;
     flex-direction: column; */
-    /* align-items: center; */
-}
+        /* align-items: center; */
+    }
 
-.topbar-content .social-icons{
-    display: flex;
-    /* display: flex;
+    .topbar-content .social-icons {
+        display: flex;
+        /* display: flex;
     flex-direction: column; */
-    align-items: center;
+        align-items: center;
 
-}
+    }
 
-/* .navbar-content {
+    /* .navbar-content {
     width: 55%;
 } */
 
-.navbar-content .nav-links{
-    display: none;
-}
+    .navbar-content .nav-links {
+        display: none;
+    }
 
 
-.navbar-content .nav-button {
-    margin-right: 0;
-    padding-right: 0;
-}
+    .navbar-content .nav-button {
+        margin-right: 0;
+        padding-right: 0;
+    }
 
-.navbar-content .nav-button .btn{
+    .navbar-content .nav-button .btn {
 
-    background-color: #50bd78;
-    color: #fff;
-    font-size: 0.45rem;
-    /* padding: 0.213rem 0.363rem, 0.213rem 0; */
+        background-color: #50bd78;
+        color: #fff;
+        font-size: 0.45rem;
+        /* padding: 0.213rem 0.363rem, 0.213rem 0; */
         padding: 0.213rem 0.363rem, 0.213rem 0;
-    text-decoration: none;
-    font-weight: 200;
-    box-shadow: 0 0.188rem 0.25rem rgba(42, 88, 60, 0.356);
+        text-decoration: none;
+        font-weight: 200;
+        box-shadow: 0 0.188rem 0.25rem rgba(42, 88, 60, 0.356);
+    }
+
+    .key-features .container {
+        margin: 0 0 0 0;
+        padding: 1.875rem 0 1.375rem;
+    }
+
+
 }
 
-.key-features .container {
-    margin: 0 0 0 0;
-    padding: 1.875rem 0 1.375rem;
-}
-
-
-}
-
-@media (max-width: 768px){
+@media (max-width: 768px) {
     .navbar-content {
-    width: 95%;
+        width: 95%;
+    }
+
+    .navbar-content .nav-links {
+        display: none;
+    }
+
+    .navbar-content .nav-button .btn {
+
+        background-color: #50bd78;
+        color: #fff;
+        font-size: 0.45rem;
+        padding: 0.213rem 0.363rem, 0.213rem 0;
+        text-decoration: none;
+        font-weight: 200;
+        box-shadow: 0 0.188rem 0.25rem rgba(42, 88, 60, 0.356);
+    }
+
 }
 
-.navbar-content .nav-links{
-    display: none;
-}
 
-.navbar-content .nav-button .btn{
+@media (max-width: 1024px) {
 
-    background-color: #50bd78;
-    color: #fff;
-    font-size: 0.45rem;
-    padding: 0.213rem 0.363rem, 0.213rem 0;
-    text-decoration: none;
-    font-weight: 200;
-    box-shadow: 0 0.188rem 0.25rem rgba(42, 88, 60, 0.356);
-}
+    .navbar-content .nav-links a {
+        text-decoration: none;
+        color: #232b3f;
+        font-size: 1rem;
+        display: block;
+        padding: 0.313rem 0.200rem;
+    }
 
-}
+    .navbar-content .logo img {
+        max-width: 2.75rem;
+        max-height: 2.75rem;
+    }
+
+    .navbar-content .logo span {
+        font-size: 1rem;
+    }
 
 
-@media (max-width: 1024px){
-
-.navbar-content .nav-links a {
-    text-decoration: none;
-    color: #232b3f;
-    font-size: 1rem;
-    display: block;
-    padding: 0.313rem 0.200rem;
-}
-
-.navbar-content .logo img {
-    max-width: 2.75rem;
-    max-height: 2.75rem;
-}
-
-.navbar-content .logo span {
-    font-size: 1rem;
-}
-
- 
 }
 
 
@@ -473,13 +473,14 @@ body {
 /* ================= LATEST NEWS ================= */
 .latest-news {
     /* padding: 1.875rem 0; */
-        padding: 3.75rem 0 3.75rem;
+    padding: 3.75rem 0 3.75rem;
     background-color: #ffffff;
 }
 
 .latest-news .container {
     margin: 0 12.5vw;
     padding: 1.25rem 0 3.125rem;
+    overflow: hidden;
 }
 
 .latest-news .news-header {
@@ -503,8 +504,9 @@ body {
 .news-grid {
     display: grid;
     /* Increase width per card */
-    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
     gap: 1rem;
+    align-items: center;
 }
 
 .news-card {
@@ -512,28 +514,42 @@ body {
     background: #fff;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
     overflow: hidden;
-    /* align-items: stretch; */
-    /* max-width: 100vw; */
-    /* max-height: 50vh; */
+    height: 180px;
+    align-items: center;
 }
 
 
 /* IMAGE LEFT SIDE — TAKES 40% WIDTH */
 .news-card img {
-    width: 40%; 
+    width: 40%;
+    height: 100%;
     object-fit: cover;
     /* keeps image covering area */
-      aspect-ratio: 1 / 1;
-    /* flex-shrink: 0; */
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
     /* prevents shrinking on small screens */
 }
+
+/* ----- MOBILE FIX ----- */
+@media (max-width: 480px) {
+    .news-card {
+        height: 140px; /* smaller card height */
+    }
+
+    .news-card img {
+        width: 110px;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
 
 
 
 /* CONTENT RIGHT SIDE — TAKES REMAINING 60% */
 .news-content {
     flex: 1;
-    padding: 1rem 1rem  0.35rem 0.50rem ;
+    padding: 0.35rem 1rem 0.35rem 0.50rem;
     display: flex;
     flex-direction: column;
     /* justify-content: center; */
@@ -544,14 +560,40 @@ body {
 }
 
 
-
 .news-content h3 {
+    font-size: clamp(0.80rem, 1.2vw, 1rem);
+}
+
+.news-content p {
+    font-size: clamp(0.7rem, 1vw, 0.85rem);
+}
+
+.news-content a {
+    font-size: clamp(0.75rem, 1vw, 0.875rem);
+     color: #09d3da;
+}
+
+.news-content span {
+    font-size: clamp(0.6rem, 0.9vw, 0.7rem);
+}
+
+
+
+/* .news-content h3 {
     font-size: 1rem;
     font-weight: 600;
 }
 
 .news-content p {
     font-size: 0.800rem;
+    ye
+      overflow-y: auto;
+    max-height: 80px;  
+    ya     
+        display: -webkit-box;
+    -webkit-line-clamp: 3;   limit to 3 lines
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 
 .news-content a {
@@ -559,9 +601,32 @@ body {
     color: #09d3da;
 }
 
-.news-content span{
-        font-size: 0.700rem;
+.news-content span {
+    font-size: 0.700rem;
+} */
+
+/* 👉 “No amount of changing font-size can stop text from wrapping when the width gets smaller.”
+
+Even if you reduce font size from 18px → 14px → 10px → 8px,
+text still wraps on mobile because width shrinks so much.
+
+This is why your card height still increases. */
+
+
+/* @media (min-width: 768px) {
+    .card {
+        font-size: 16px;
+         tablet 
+    }
 }
+
+@media (min-width: 480px) {
+    .card {
+        font-size: 14px;
+         MOBILE 
+    }
+} */
+
 
 
 
@@ -719,64 +784,60 @@ body {
 
 
 .about-us {
-  display: flex;
-  flex-direction: column;
-  gap:2rem;
-  font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    font-size: 13px;
 }
 
 .footer-info {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 .info-item {
-  display: flex;
-  align-items: center;
-  /* aligns icon to top for multi-line */
-  gap: 1rem;
-  /* space between icon and text */
+    display: flex;
+    align-items: center;
+    /* aligns icon to top for multi-line */
+    gap: 1rem;
+    /* space between icon and text */
 }
 
 .info-item i {
-  font-size: 13px;
-  flex-shrink: 0;
+    font-size: 13px;
+    flex-shrink: 0;
 }
 
 
 .multi-line {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  /* remove extra space between lines */
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    /* remove extra space between lines */
 }
 
 .multi-line span {
-  line-height: 1.4;
-  margin: 0;
-  padding: 0;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
 }
 
 
 
 .latest-blog h3 {
-  margin: 0px 0px 8px;
-  font-weight: lighter;
-  /* white-space: nowrap; */
+    margin: 0px 0px 8px;
+    font-weight: lighter;
+    /* white-space: nowrap; */
 }
 
 .blog-post {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  /* vertically centers icon and text */
-  margin-bottom: 10px;
-  /* space between list items */
-  gap: 6px;
-  font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* vertically centers icon and text */
+    margin-bottom: 10px;
+    /* space between list items */
+    gap: 6px;
+    font-size: 13px;
 }
-
-
-
-
